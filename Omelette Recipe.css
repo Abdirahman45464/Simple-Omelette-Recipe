@@ -1,0 +1,169 @@
+@font-face {
+  font-family: Youngserif;
+  src: url(../codes/Young_Serif/YoungSerif-Regular.ttf);
+}
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body{
+  width: 100vw;
+  font-family: sans-serif;
+  line-height: 1.5;
+  font-size: 16px;
+}
+
+img{
+  display: inline-block;
+  max-width: 100%;
+  border-radius: 15px;
+  margin: 30px auto;
+}
+
+h1{
+  font-family: 'Youngserif';
+  font-weight: lighter;
+  font-size: 45px;
+  word-spacing: 2px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+h2{
+  /* font-family: 'Youngserif'; */
+  font-size: 35px;
+  margin: 10px 0;
+  color: rgb(161, 101, 5);
+}
+
+ul li p, ol li p{
+  margin: 5px;
+  font-weight: 400;
+  color: black;
+}
+/* showcase */
+
+.card1{
+  background-color: rgba(243, 187, 243, 0.218);
+  color: purple;
+  padding: 30px;
+  border-radius: 15px;
+  margin: 20px 0;
+}
+
+.card ul{
+  padding:0px 20px;
+}
+
+.card li p{
+  margin: 5px;
+  color: black;
+}
+
+.card li span{
+  font-weight: bold;
+}
+
+/* Ingredients */
+.card2{
+  background-color: white;
+  color: rgb(161, 101, 5);
+  padding: 10px 0px;
+  line-height: 1.7;
+}
+
+.card2 ul{
+  margin-left: 5px;
+}
+
+.showcase .container, .instructions .container{
+  border-bottom: 1px solid black;
+}
+
+/* Instruction */
+.instructions{
+  color: rgb(161, 101, 5);
+}
+
+.instructions ol{
+  margin-left: 20px;
+  font-weight: bold;
+}
+
+/* Nutrition */
+.grid p{
+  width: 100%;
+  padding: 10px;
+  margin-left: 10px
+}
+
+.container>p{
+  margin-bottom: 15px;
+}
+
+
+/* utilities */
+
+.container{
+  width: 65%;
+  margin: 0 auto;
+}
+
+.flex{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.grid{
+  width: 100%;
+  margin: 5px 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-bottom: 1px rgba(175, 175, 175, 0.638) solid;
+}
+
+.grid:nth-of-type(4){
+  border-bottom: none;
+}
+
+.card{
+  margin: 20px 0;
+  line-height: 1.7;
+}
+
+.highlight{
+  color: rgb(161, 101, 5);
+  font-weight: bold;
+}
+
+
+@media(max-width: 845px) {
+  body{
+    line-height: 1.1;
+  }
+
+  h1{
+    font-size: 37px;
+    margin-bottom: 20px;
+  }
+
+  h2{
+    font-size: 29px;
+  }
+  .container{
+    width: 90%;
+    margin-bottom: 20px;
+  }
+  img{
+    margin-left: 0;
+    margin-right: 0;
+    margin-top: 0;
+    border-radius: 0;
+    min-width: 100vw;
+  }
+}
